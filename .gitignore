@@ -31,8 +31,6 @@ yarn-error.log*
 .pnpm-debug.log*
 
 # env files (can opt-in for committing if needed)
-.env*
-.env.local
 
 # vercel
 .vercel
@@ -45,10 +43,10 @@ hormiruta-62b1a-firebase-adminsdk-fbsvc-78ee547009.json
 # security & environment
 security-vault.mjs
 # .env.vault ahora se permite para que Vercel lo lea
-.env*
 !.env.example
 .flaskenv*
 !.env.project
 branch_structure.json
 temp_auto_push.bat
 temp_interactive_push.bat
+config.bat
